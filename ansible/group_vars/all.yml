@@ -1,0 +1,4 @@
+---
+nginx_site_path: /etc/nginx/sites-enabled/default
+web_root: /var/www/html
+summary_file: /out/summary.json
